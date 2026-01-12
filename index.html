@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <div class="start">
+            <div class="dateDiv">00/00/0000</div>
+            <div class="dayDiv">Monday</div>
+            <div class="timeDiv">00:00:00</div>
+            <button class="them">Change Theme</button>
+            <div class="input-box">
+                <input type="text" id="searchBox" placeholder="Enter text">
+                <button id="searchButton"><i class="ri-search-line"></i></button>
+            </div>
+            <div class="error"></div>
+            <div class="side-task">
+                <div class="logo">
+                    <i class="ri-windy-line"></i>
+                </div>
+                <div class="cloud">
+                    <img src="./icons8-rain-cloud-100.png" alt="Image not found">
+                    <p>weather</p>
+                </div>
+                <div class="city">
+                    <i class="ri-list-unordered"></i>
+                    <p>Cities</p>
+                </div>
+                <div class="map">
+                    <i class="ri-map-fill"></i>
+                    <p>Map</p>
+                </div>
+                <div class="setting">
+                    <i class="ri-equalizer-fill"></i>
+                    <p>Setting</p>
+                </div>
+            </div>
+            <div class="info-1">
+                <p>Today's Forecast</p>
+                <div class="hourly-container">
+                </div>
+            </div>
+            <div class="info-2">
+                <p>Air Condition</p>
+                <div class="AirCondition">
+                    <div class="realFeel">
+                        <i class="ri-temp-cold-line"></i>
+                        <p>Feel Like <br /> <span>0</span></p>
+
+                    </div>
+                    <div class="wind">
+                        <i class="ri-windy-line"></i>
+                        <p>Wind <br /> <span>0</span></p>
+                    </div>
+                    <div class="humidity">
+                        <img src="./icons8-humidity-100.png" alt="Image not found">
+                        <p>Humidity <br /> <span>0</span></p>
+                    </div>
+                    <div class="pressure">
+                        <img src="./icons8-air-pressure-100.png" alt="Image not found">
+                        <p>Pressure <br /> <span>0</span></p>
+                    </div>
+                    <div class="visibility">
+                        <img src="./icons8-weather-100.png" alt="Image not found">
+                        <p>Visibility <br /> <span>0</span></p>
+                    </div>
+                    <div class="tempMax">
+                        <img src="./icons8-temperature-100.png" alt="Image not found">
+                        <p>Temperature Max. <br /> <span>0</span></p>
+                    </div>
+                    <div class="tempMin">
+                        <img src="./icons8-temperaturemin-100.png" alt="Image not found">
+                        <p>Temperature Min. <br /> <span>0</span></p>
+                    </div>
+                    <div class="seaLevel">
+                        <img src="./icons8-sea-level-100.png" alt="Image not found">
+                        <p>Sea Level <br /> <span>0</span></p>
+                    </div>
+                    <div class="groundLevel">
+                        <img src="./icons8-level-up-100.png" alt="Image not found">
+                        <p>Ground Level <br /> <span>0</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <p>7-Day Forecast</p>
+            </div>
+            <div class="cityName">
+                <h1>City</h1>
+                <p>Latitude: <span class="Latitude">0</span> Longitude: <span class="Longitude">0</span></p>
+            </div>
+            <div class="wedcondition"></div>
+            <div class="temperature">
+                <h1>0°</h1>
+            </div>
+            <div class="sun">
+                <img src="./icons8-sun-100.png" alt="image not found">
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

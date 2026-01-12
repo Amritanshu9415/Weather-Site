@@ -1,0 +1,759 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+:root {
+    --pri: #5A9CB5;
+    --sec: #132440;
+    --tri1: #222222;
+    --tri2: #9cc6dbcd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    color: antiquewhite;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: var(--pri);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+
+    .start {
+        background-color: var(--sec);
+        width: 94%;
+        height: 90%;
+        border-radius: 20px;
+        border: none;
+        position: relative;
+        margin-top: 30px;
+
+        .dateDiv {
+            position: absolute;
+            top: -6%;
+            left: -2%;
+            font-size: 25px;
+            color: #222222;
+        }
+
+        .dayDiv {
+            position: absolute;
+            font-size: 25px;
+            padding: 0px 15px;
+            top: 2%;
+            right: 12%;
+        }
+
+        .timeDiv {
+            position: absolute;
+            top: 2%;
+            right: 1%;
+            font-size: 25px;
+            padding: 0px 15px;
+        }
+
+        .them {
+            position: absolute;
+            top: -7%;
+            right: -2%;
+            padding: 10px;
+            background-color: var(--sec);
+            border: none;
+            border-radius: 10px;
+            -webkit-transition: all ease 0.2s;
+            -o-transition: all ease 0.2s;
+            transition: all ease 0.2s;
+            color: antiquewhite;
+        }
+
+        .them:active {
+            -webkit-transform: scale(0.97);
+                -ms-transform: scale(0.97);
+                    transform: scale(0.97);
+        }
+
+        .input-box {
+            position: absolute;
+            top: 2%;
+            left: 8%;
+            width: 65%;
+            height: 45px;
+            background-color: var(--tri2);
+            border-radius: 20px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-align: center;
+                -ms-flex-align: center;
+                    align-items: center;
+            padding: 5px;
+
+            input {
+                -webkit-box-flex: 1;
+                    -ms-flex: 1;
+                        flex: 1;
+                height: 100%;
+                border: none;
+                outline: none;
+                background: transparent;
+                color: var(--tri1);
+                padding-left: 10px;
+                font-size: 15px
+            }
+
+            button {
+                height: 100%;
+                padding: 0 8px;
+                border: none;
+                border-radius: 50%;
+                background-color: transparent;
+                color: var(--tri1);
+                cursor: pointer;
+                font-size: 14px;
+
+                i {
+                    font-size: 38px;
+                }
+            }
+
+            button:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+            }
+        }
+
+        .error {
+            position: absolute;
+            width: 550px;
+            height: 50px;
+            top: 10%;
+            left: 22%;
+            font-size: 20px;
+            font-weight: 300;
+            overflow: hidden;
+            word-wrap: wrap;
+            color: red;
+        }
+
+        .side-task {
+            position: absolute;
+            top: 3%;
+            left: 1.5%;
+            background-color: var(--tri2);
+            height: 95%;
+            width: 4.5%;
+            border: none;
+            border-radius: 10px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+                -ms-flex-direction: column;
+                    flex-direction: column;
+            gap: 25px;
+
+            .logo {
+                font-size: 37px;
+                padding: 14px 15px;
+                background-color: var(--sec);
+                border-radius: 40%;
+                border: none;
+                margin: 4px;
+                height: 50px;
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                cursor: pointer;
+
+            }
+
+            .logo:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+            }
+
+            .cloud {
+                height: 50px;
+                padding: 14px 15px;
+                margin: 4px;
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                cursor: pointer;
+
+                img {
+                    width: 50px;
+                    height: 50px;
+                }
+            }
+
+            .cloud:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+            }
+
+            .city {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                font-size: 15px;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                cursor: pointer;
+
+                i {
+                    font-size: 30px;
+                    margin-bottom: 2px;
+                }
+            }
+
+            .city:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+            }
+
+            .map {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                font-size: 15px;
+                cursor: pointer;
+
+                i {
+                    font-size: 30px;
+                    margin-bottom: 2px;
+                }
+            }
+
+            .map:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+            }
+
+            .setting {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                -webkit-box-pack: center;
+                    -ms-flex-pack: center;
+                        justify-content: center;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                font-size: 15px;
+                cursor: pointer;
+
+                i {
+                    font-size: 30px;
+                    margin-bottom: 2px;
+                }
+            }
+
+            .setting:active {
+                -webkit-transform: scale(0.95);
+                    -ms-transform: scale(0.95);
+                        transform: scale(0.95);
+
+            }
+        }
+
+        .info-1 {
+            position: absolute;
+            top: 33%;
+            left: 8%;
+            background-color: var(--tri2);
+            width: 66%;
+            height: 200px;
+            border-radius: 10px;
+            padding: 10px 20px;
+
+            p {
+                color: antiquewhite;
+                font-size: 25px;
+                margin-bottom: 10px;
+            }
+
+            .hourly-container {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                gap: 60px;
+                margin-top: 5px;
+            }
+
+            .hourweather {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                -webkit-box-align: center;
+                    -ms-flex-align: center;
+                        align-items: center;
+                padding: 2px;
+                border-radius: 10px;
+                background: rgba(255, 255, 255, 0.1);
+            }
+
+            .time {
+                font-size: 15px;
+                color: antiquewhite;
+            }
+
+            #weatherIcon {
+                width: 75px;
+                height: 75px;
+                margin: 5px 0;
+            }
+
+            .hourtemp {
+                font-size: 20px;
+                color: antiquewhite;
+            }
+        }
+
+        .info-2 {
+            position: absolute;
+            background-color: var(--tri2);
+            width: 66%;
+            height: 220px;
+            border: none;
+            border-radius: 10px;
+            top: 65%;
+            left: 8%;
+
+            p {
+                color: antiquewhite;
+                font-size: 25px;
+                margin: 15px;
+            }
+
+            .AirCondition {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: vertical;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: column;
+                        flex-direction: column;
+                gap: 10px;
+
+                .realFeel {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 48%;
+                    left: 1%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    i {
+                        font-size: 35px;
+                    }
+                }
+
+                .wind {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 48%;
+                    left: 25%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    i {
+                        font-size: 35px;
+                    }
+                }
+
+                .humidity {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 48%;
+                    left: 45%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .pressure {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 48%;
+                    right: 20%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .visibility {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 48%;
+                    right: 0%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .tempMax {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 10%;
+                    left: 1%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .tempMin {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 10%;
+                    left: 28%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .seaLevel {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 10%;
+                    left: 56%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+
+                .groundLevel {
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    -webkit-box-orient: horizontal;
+                    -webkit-box-direction: normal;
+                        -ms-flex-direction: row;
+                            flex-direction: row;
+                    -webkit-box-pack: center;
+                        -ms-flex-pack: center;
+                            justify-content: center;
+                    -webkit-box-align: center;
+                        -ms-flex-align: center;
+                            align-items: center;
+                    position: absolute;
+                    bottom: 10%;
+                    left: 77%;
+
+                    p {
+                        font-size: 20px;
+                    }
+
+                    img {
+                        width: 20px;
+                        height: 30px;
+                    }
+                }
+            }
+        }
+
+        .right {
+            height: 90%;
+            width: 24%;
+            background-color: var(--tri2);
+            border: none;
+            border-radius: 10px;
+            position: absolute;
+            top: 7.5%;
+            right: 1%;
+
+            p {
+                color: antiquewhite;
+                font-size: 25px;
+                margin-bottom: 10px;
+                margin-left: 10px;
+                margin-top: 5px;
+            }
+
+            .container {
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-orient: horizontal;
+                -webkit-box-direction: normal;
+                    -ms-flex-direction: row;
+                        flex-direction: row;
+                gap: 35px;
+                margin-left: 15px;
+                margin-top: 30px;
+
+                .today {
+                    font-size: 20px;
+                    margin-top: 12px;
+                }
+
+                .sunday {
+                    font-size: 20px;
+                    display: -webkit-box;
+                    display: -ms-flexbox;
+                    display: flex;
+                    gap: 5px;
+
+                    img {
+                        width: 50px;
+                        height: 50px;
+                    }
+                }
+
+                .minmax {
+                    p {
+                        font-size: 25px;
+                    }
+                }
+            }
+        }
+
+        .cityName {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+                -ms-flex-direction: column;
+                    flex-direction: column;
+            position: absolute;
+            top: 11%;
+            left: 13%;
+
+            h1 {
+                font-size: 45px;
+                margin-bottom: 5px;
+            }
+        }
+
+        .wedcondition {
+            position: absolute;
+            top: 15%;
+            left: 32%;
+            font-size: 20px;
+        }
+
+        .temperature {
+            position: absolute;
+            top: 20%;
+            left: 32%;
+            font-size: 30px;
+        }
+
+        .sun {
+            position: absolute;
+            top: 10%;
+            right: 30%;
+
+            img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    }
+}

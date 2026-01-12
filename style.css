@@ -1,0 +1,494 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+:root {
+  --pri: #5A9CB5;
+  --sec: #132440;
+  --tri1: #222222;
+  --tri2: #9cc6dbcd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  color: antiquewhite;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--pri);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .start {
+  background-color: var(--sec);
+  width: 94%;
+  height: 90%;
+  border-radius: 20px;
+  border: none;
+  position: relative;
+  margin-top: 30px;
+}
+main .start .dateDiv {
+  position: absolute;
+  top: -6%;
+  left: -2%;
+  font-size: 25px;
+  color: #222222;
+}
+main .start .dayDiv {
+  position: absolute;
+  font-size: 25px;
+  padding: 0px 15px;
+  top: 2%;
+  right: 12%;
+}
+main .start .timeDiv {
+  position: absolute;
+  top: 2%;
+  right: 1%;
+  font-size: 25px;
+  padding: 0px 15px;
+}
+main .start .them {
+  position: absolute;
+  top: -7%;
+  right: -2%;
+  padding: 10px;
+  background-color: var(--sec);
+  border: none;
+  border-radius: 10px;
+  transition: all ease 0.2s;
+  color: antiquewhite;
+}
+main .start .them:active {
+  transform: scale(0.97);
+}
+main .start .input-box {
+  position: absolute;
+  top: 2%;
+  left: 8%;
+  width: 65%;
+  height: 45px;
+  background-color: var(--tri2);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+main .start .input-box input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--tri1);
+  padding-left: 10px;
+  font-size: 15px;
+}
+main .start .input-box button {
+  height: 100%;
+  padding: 0 8px;
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+  color: var(--tri1);
+  cursor: pointer;
+  font-size: 14px;
+}
+main .start .input-box button i {
+  font-size: 38px;
+}
+main .start .input-box button:active {
+  transform: scale(0.95);
+}
+main .start .error {
+  position: absolute;
+  width: 550px;
+  height: 50px;
+  top: 10%;
+  left: 22%;
+  font-size: 20px;
+  font-weight: 300;
+  overflow: hidden;
+  word-wrap: wrap;
+  color: red;
+}
+main .start .side-task {
+  position: absolute;
+  top: 3%;
+  left: 1.5%;
+  background-color: var(--tri2);
+  height: 95%;
+  width: 4.5%;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+main .start .side-task .logo {
+  font-size: 37px;
+  padding: 14px 15px;
+  background-color: var(--sec);
+  border-radius: 40%;
+  border: none;
+  margin: 4px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+main .start .side-task .logo:active {
+  transform: scale(0.95);
+}
+main .start .side-task .cloud {
+  height: 50px;
+  padding: 14px 15px;
+  margin: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+main .start .side-task .cloud img {
+  width: 50px;
+  height: 50px;
+}
+main .start .side-task .cloud:active {
+  transform: scale(0.95);
+}
+main .start .side-task .city {
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+main .start .side-task .city i {
+  font-size: 30px;
+  margin-bottom: 2px;
+}
+main .start .side-task .city:active {
+  transform: scale(0.95);
+}
+main .start .side-task .map {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+}
+main .start .side-task .map i {
+  font-size: 30px;
+  margin-bottom: 2px;
+}
+main .start .side-task .map:active {
+  transform: scale(0.95);
+}
+main .start .side-task .setting {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+}
+main .start .side-task .setting i {
+  font-size: 30px;
+  margin-bottom: 2px;
+}
+main .start .side-task .setting:active {
+  transform: scale(0.95);
+}
+main .start .info-1 {
+  position: absolute;
+  top: 33%;
+  left: 8%;
+  background-color: var(--tri2);
+  width: 66%;
+  height: 200px;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+main .start .info-1 p {
+  color: antiquewhite;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+main .start .info-1 .hourly-container {
+  display: flex;
+  gap: 60px;
+  margin-top: 5px;
+}
+main .start .info-1 .hourweather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+}
+main .start .info-1 .time {
+  font-size: 15px;
+  color: antiquewhite;
+}
+main .start .info-1 #weatherIcon {
+  width: 75px;
+  height: 75px;
+  margin: 5px 0;
+}
+main .start .info-1 .hourtemp {
+  font-size: 20px;
+  color: antiquewhite;
+}
+main .start .info-2 {
+  position: absolute;
+  background-color: var(--tri2);
+  width: 66%;
+  height: 220px;
+  border: none;
+  border-radius: 10px;
+  top: 65%;
+  left: 8%;
+}
+main .start .info-2 p {
+  color: antiquewhite;
+  font-size: 25px;
+  margin: 15px;
+}
+main .start .info-2 .AirCondition {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+main .start .info-2 .AirCondition .realFeel {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 48%;
+  left: 1%;
+}
+main .start .info-2 .AirCondition .realFeel p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .realFeel i {
+  font-size: 35px;
+}
+main .start .info-2 .AirCondition .wind {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 48%;
+  left: 25%;
+}
+main .start .info-2 .AirCondition .wind p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .wind i {
+  font-size: 35px;
+}
+main .start .info-2 .AirCondition .humidity {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 48%;
+  left: 45%;
+}
+main .start .info-2 .AirCondition .humidity p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .humidity img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .pressure {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 48%;
+  right: 20%;
+}
+main .start .info-2 .AirCondition .pressure p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .pressure img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .visibility {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 48%;
+  right: 0%;
+}
+main .start .info-2 .AirCondition .visibility p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .visibility img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .tempMax {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 10%;
+  left: 1%;
+}
+main .start .info-2 .AirCondition .tempMax p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .tempMax img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .tempMin {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 10%;
+  left: 28%;
+}
+main .start .info-2 .AirCondition .tempMin p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .tempMin img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .seaLevel {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 10%;
+  left: 56%;
+}
+main .start .info-2 .AirCondition .seaLevel p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .seaLevel img {
+  width: 20px;
+  height: 30px;
+}
+main .start .info-2 .AirCondition .groundLevel {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 10%;
+  left: 77%;
+}
+main .start .info-2 .AirCondition .groundLevel p {
+  font-size: 20px;
+}
+main .start .info-2 .AirCondition .groundLevel img {
+  width: 20px;
+  height: 30px;
+}
+main .start .right {
+  height: 90%;
+  width: 24%;
+  background-color: var(--tri2);
+  border: none;
+  border-radius: 10px;
+  position: absolute;
+  top: 7.5%;
+  right: 1%;
+}
+main .start .right p {
+  color: antiquewhite;
+  font-size: 25px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-top: 5px;
+}
+main .start .right .container {
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+  margin-left: 15px;
+  margin-top: 30px;
+}
+main .start .right .container .today {
+  font-size: 20px;
+  margin-top: 12px;
+}
+main .start .right .container .sunday {
+  font-size: 20px;
+  display: flex;
+  gap: 5px;
+}
+main .start .right .container .sunday img {
+  width: 50px;
+  height: 50px;
+}
+main .start .right .container .minmax p {
+  font-size: 25px;
+}
+main .start .cityName {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 11%;
+  left: 13%;
+}
+main .start .cityName h1 {
+  font-size: 45px;
+  margin-bottom: 5px;
+}
+main .start .wedcondition {
+  position: absolute;
+  top: 15%;
+  left: 32%;
+  font-size: 20px;
+}
+main .start .temperature {
+  position: absolute;
+  top: 20%;
+  left: 32%;
+  font-size: 30px;
+}
+main .start .sun {
+  position: absolute;
+  top: 10%;
+  right: 30%;
+}
+main .start .sun img {
+  width: 150px;
+  height: 150px;
+}/*# sourceMappingURL=style.css.map */
